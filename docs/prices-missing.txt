@@ -1,15 +1,14 @@
 1 Strixhaven Stadium (FCA) 63†
 1 Hildibrand Manderville // Gentleman's Rise (FIC) 83
 1 Hildibrand Manderville // Gentleman's Rise (FIC) 173
-1 Secret Rendezvous (FIC) 217
 1 Celes, Rune Knight (FIC) 220
 1 Cloud, Ex-SOLDIER (FIC) 221
 1 Tifa, Martial Artist (FIC) 225
 1 Y'shtola, Night's Blessed (FIC) 226
 1 Hypnotic Sprite // Mesmeric Glare (FIC) 264
 1 Murderous Rider // Swift End (FIC) 279
+1 Mega Flare (FIC) 456
 1 Aerith, Last Ancient (FIC) 471
-1 Locke, Treasure Hunter (FIC) 475
 1 Crystal Fragments // Summon: Alexander (FIN) 13
 1 Dion, Bahamut's Dominant // Bahamut, Warden of Light (FIN) 16
 1 Sidequest: Catch a Fish // Cooking Campsite (FIN) 31
@@ -54,7 +53,6 @@
 1 Kefka, Court Mage // Kefka, Ruler of Ruin (FIN) 322
 1 Terra, Magical Adept // Esper Terra (FIN) 323
 1 Venat, Heart of Hydaelyn // Hydaelyn, the Mothercrystal (FIN) 329
-1 Sin, Spira's Punishment (FIN) 348
 1 Balamb Garden, SeeD Academy // Balamb Garden, Airborne (FIN) 354
 1 Crystal Fragments // Summon: Alexander (FIN) 357
 1 Summon: Leviathan (FIN) 361
@@ -85,7 +83,6 @@
 1 Zenos yae Galvus // Shinryu, Transcendent Rival (FIN) 455
 1 Clive, Ifrit's Dominant // Ifrit, Warden of Inferno (FIN) 458
 1 Absolute Virtue (FIN) 476
-1 Cloud, Planet's Champion (FIN) 482
 1 Emet-Selch, Unsundered // Hades, Sorcerer of Eld (FIN) 483
 1 The Emperor of Palamecia // The Lord Master of Hell (FIN) 484
 1 Exdeath, Void Warlock // Neo Exdeath, Dimension's End (FIN) 485
@@ -94,7 +91,6 @@
 1 Kefka, Court Mage // Kefka, Ruler of Ruin (FIN) 496
 1 Kuja, Genome Sorcerer // Trance Kuja, Fate Defied (FIN) 497
 1 Kuja, Genome Sorcerer // Trance Kuja, Fate Defied (FIN) 497†
-1 Sephiroth, Planet's Heir (FIN) 505
 1 Serah Farron // Crystallized Serah (FIN) 506
 1 Terra, Magical Adept // Esper Terra (FIN) 511
 1 Ultimecia, Time Sorceress // Ultimecia, Omnipotent (FIN) 513
@@ -124,6 +120,7 @@
 1 Machinist's Arsenal (PFIN) 23s
 1 Moogles' Valor (PFIN) 27s
 1 Venat, Heart of Hydaelyn // Hydaelyn, the Mothercrystal (PFIN) 39s
+1 The Wind Crystal (PFIN) 43s
 1 Gogo, Master of Mimicry (PFIN) 54s
 1 Jill, Shiva's Dominant // Shiva, Warden of Ice (PFIN) 58s
 1 Memories Returning (PFIN) 63s
@@ -142,9 +139,13 @@
 1 Joshua, Phoenix's Dominant // Phoenix, Warden of Fire (PFIN) 229s
 1 Kefka, Court Mage // Kefka, Ruler of Ruin (PFIN) 231s
 1 Kuja, Genome Sorcerer // Trance Kuja, Fate Defied (PFIN) 232s
+1 Lightning, Army of One (PFIN) 233s
 1 Serah Farron // Crystallized Serah (PFIN) 240s
 1 Terra, Magical Adept // Esper Terra (PFIN) 245s
 1 Vivi Ornitier (PFIN) 248s
+1 Aettir and Priwen (PFIN) 253s
+1 The Masamune (PFIN) 264s
+1 The Regalia (PFIN) 267s
 1 Balamb Garden, SeeD Academy // Balamb Garden, Airborne (PFIN) 272s
 1 Ishgard, the Holy See // Faith & Grief (PFIN) 283s
 1 Jidoor, Aristocratic Capital // Overture (PFIN) 284s
