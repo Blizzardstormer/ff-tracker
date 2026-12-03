@@ -1,5 +1,3 @@
-1 Azusa, Lost but Seeking (FCA) 15
-1 Kinnan, Bonder Prodigy (FCA) 55
 1 Strixhaven Stadium (FCA) 63†
 1 Hildibrand Manderville // Gentleman's Rise (FIC) 83
 1 Hildibrand Manderville // Gentleman's Rise (FIC) 173
@@ -10,11 +8,9 @@
 1 Y'shtola, Night's Blessed (FIC) 226
 1 Hypnotic Sprite // Mesmeric Glare (FIC) 264
 1 Murderous Rider // Swift End (FIC) 279
+1 Solemn Simulacrum (FIC) 360
 1 Flooded Grove (FIC) 393
-1 Rinoa, Angel Wing (FIC) 450
-1 Mega Flare (FIC) 456
-1 Tataru Taru (FIC) 466
-1 Estinien Varlineau (FIC) 474
+1 Aerith, Last Ancient (FIC) 471
 1 Crystal Fragments // Summon: Alexander (FIN) 13
 1 Dion, Bahamut's Dominant // Bahamut, Warden of Light (FIN) 16
 1 Sidequest: Catch a Fish // Cooking Campsite (FIN) 31
@@ -62,7 +58,6 @@
 1 Sin, Spira's Punishment (FIN) 348
 1 Balamb Garden, SeeD Academy // Balamb Garden, Airborne (FIN) 354
 1 Crystal Fragments // Summon: Alexander (FIN) 357
-1 Summon: Leviathan (FIN) 361
 1 Jecht, Reluctant Guardian // Braska's Final Aeon (FIN) 363
 1 Esper Origins // Summon: Esper Maduin (FIN) 370
 1 Dion, Bahamut's Dominant // Bahamut, Warden of Light (FIN) 376
@@ -89,7 +84,6 @@
 1 Vincent Valentine // Galian Beast (FIN) 454
 1 Zenos yae Galvus // Shinryu, Transcendent Rival (FIN) 455
 1 Clive, Ifrit's Dominant // Ifrit, Warden of Inferno (FIN) 458
-1 Tifa Lockhart (FIN) 473
 1 Absolute Virtue (FIN) 476
 1 Cloud, Planet's Champion (FIN) 482
 1 Emet-Selch, Unsundered // Hades, Sorcerer of Eld (FIN) 483
@@ -100,6 +94,7 @@
 1 Kefka, Court Mage // Kefka, Ruler of Ruin (FIN) 496
 1 Kuja, Genome Sorcerer // Trance Kuja, Fate Defied (FIN) 497
 1 Kuja, Genome Sorcerer // Trance Kuja, Fate Defied (FIN) 497†
+1 Sephiroth, Planet's Heir (FIN) 505
 1 Serah Farron // Crystallized Serah (FIN) 506
 1 Terra, Magical Adept // Esper Terra (FIN) 511
 1 Ultimecia, Time Sorceress // Ultimecia, Omnipotent (FIN) 513
@@ -111,7 +106,6 @@
 1 Vincent Valentine // Galian Beast (FIN) 528
 1 Zenos yae Galvus // Shinryu, Transcendent Rival (FIN) 529
 1 Clive, Ifrit's Dominant // Ifrit, Warden of Inferno (FIN) 530
-1 Balthier and Fran (FIN) 538
 1 Emet-Selch, Unsundered // Hades, Sorcerer of Eld (FIN) 539
 1 Joshua, Phoenix's Dominant // Phoenix, Warden of Fire (FIN) 542
 1 Kefka, Court Mage // Kefka, Ruler of Ruin (FIN) 543
@@ -122,20 +116,15 @@
 1 Traveling Chocobo (FIN) 551b
 1 Traveling Chocobo (FIN) 551c
 1 Traveling Chocobo (FIN) 551f
-1 Cloud, Planet's Champion (FIN) 552
 1 Cloud, Midgar Mercenary (FIN) 564
-1 Tifa Lockhart (FIN) 567
-1 Vivi Ornitier (FIN) 570
 1 Summon: Bahamut (PFIN) 1s
 1 Dion, Bahamut's Dominant // Bahamut, Warden of Light (PFIN) 16s
 1 From Father to Son (PFIN) 20s
-1 Machinist's Arsenal (PFIN) 23s
 1 Moogles' Valor (PFIN) 27s
 1 Venat, Heart of Hydaelyn // Hydaelyn, the Mothercrystal (PFIN) 39s
 1 The Wind Crystal (PFIN) 43s
 1 Gogo, Master of Mimicry (PFIN) 54s
 1 Jill, Shiva's Dominant // Shiva, Warden of Ice (PFIN) 58s
-1 Memories Returning (PFIN) 63s
 1 Summon: Leviathan (PFIN) 77s
 1 The Water Crystal (PFIN) 85s
 1 Y'shtola Rhul (PFIN) 86s
@@ -145,9 +134,10 @@
 1 Vincent Valentine // Galian Beast (PFIN) 125s
 1 Zenos yae Galvus // Shinryu, Transcendent Rival (PFIN) 127s
 1 Clive, Ifrit's Dominant // Ifrit, Warden of Inferno (PFIN) 133s
+1 Raubahn, Bull of Ala Mhigo (PFIN) 151s
 1 Triple Triad (PFIN) 166s
 1 Esper Origins // Summon: Esper Maduin (PFIN) 185s
-1 A Realm Reborn (PFIN) 196s
+1 Balthier and Fran (PFIN) 213s
 1 Emet-Selch, Unsundered // Hades, Sorcerer of Eld (PFIN) 218s
 1 Joshua, Phoenix's Dominant // Phoenix, Warden of Fire (PFIN) 229s
 1 Kefka, Court Mage // Kefka, Ruler of Ruin (PFIN) 231s
@@ -158,7 +148,6 @@
 1 Vivi Ornitier (PFIN) 248s
 1 Aettir and Priwen (PFIN) 253s
 1 The Masamune (PFIN) 264s
-1 The Regalia (PFIN) 267s
 1 Balamb Garden, SeeD Academy // Balamb Garden, Airborne (PFIN) 272s
 1 Ishgard, the Holy See // Faith & Grief (PFIN) 283s
 1 Jidoor, Aristocratic Capital // Overture (PFIN) 284s
