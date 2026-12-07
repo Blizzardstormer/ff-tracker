@@ -1,15 +1,19 @@
-1 Azusa, Lost but Seeking (FCA) 15
 1 Strixhaven Stadium (FCA) 63†
 1 Hildibrand Manderville // Gentleman's Rise (FIC) 83
+1 Cloud, Ex-SOLDIER (FIC) 168
 1 Hildibrand Manderville // Gentleman's Rise (FIC) 173
+1 Y'shtola, Night's Blessed (FIC) 207
 1 Celes, Rune Knight (FIC) 220
 1 Cloud, Ex-SOLDIER (FIC) 221
 1 Tifa, Martial Artist (FIC) 225
 1 Y'shtola, Night's Blessed (FIC) 226
+1 Chasm Skulker (FIC) 262
 1 Hypnotic Sprite // Mesmeric Glare (FIC) 264
 1 Murderous Rider // Swift End (FIC) 279
+1 Solemn Simulacrum (FIC) 360
 1 Tataru Taru (FIC) 466
 1 Aerith, Last Ancient (FIC) 471
+1 Estinien Varlineau (FIC) 474
 1 Crystal Fragments // Summon: Alexander (FIN) 13
 1 Dion, Bahamut's Dominant // Bahamut, Warden of Light (FIN) 16
 1 Sidequest: Catch a Fish // Cooking Campsite (FIN) 31
@@ -115,12 +119,12 @@
 1 Traveling Chocobo (FIN) 551c
 1 Traveling Chocobo (FIN) 551f
 1 Cloud, Midgar Mercenary (FIN) 564
-1 Mountain (FIN) 575
+1 Vivi Ornitier (FIN) 570
+1 Forest (FIN) 576
 1 Astrologian's Planisphere (FIN) 581
 1 Summon: Bahamut (PFIN) 1s
 1 Dion, Bahamut's Dominant // Bahamut, Warden of Light (PFIN) 16s
 1 From Father to Son (PFIN) 20s
-1 Moogles' Valor (PFIN) 27s
 1 Venat, Heart of Hydaelyn // Hydaelyn, the Mothercrystal (PFIN) 39s
 1 Astrologian's Planisphere (PFIN) 46s
 1 Gogo, Master of Mimicry (PFIN) 54s
