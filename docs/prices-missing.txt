@@ -1,18 +1,17 @@
+1 Adeline, Resplendent Cathar (FCA) 1
+1 Azusa, Lost but Seeking (FCA) 15
 1 Strixhaven Stadium (FCA) 63†
 1 Hildibrand Manderville // Gentleman's Rise (FIC) 83
-1 Cloud, Ex-SOLDIER (FIC) 168
 1 Hildibrand Manderville // Gentleman's Rise (FIC) 173
 1 Y'shtola, Night's Blessed (FIC) 207
 1 Celes, Rune Knight (FIC) 220
 1 Cloud, Ex-SOLDIER (FIC) 221
 1 Tifa, Martial Artist (FIC) 225
 1 Y'shtola, Night's Blessed (FIC) 226
-1 Chasm Skulker (FIC) 262
 1 Hypnotic Sprite // Mesmeric Glare (FIC) 264
 1 Murderous Rider // Swift End (FIC) 279
 1 Solemn Simulacrum (FIC) 360
 1 Tataru Taru (FIC) 466
-1 Aerith, Last Ancient (FIC) 471
 1 Estinien Varlineau (FIC) 474
 1 Crystal Fragments // Summon: Alexander (FIN) 13
 1 Dion, Bahamut's Dominant // Bahamut, Warden of Light (FIN) 16
@@ -60,6 +59,7 @@
 1 Venat, Heart of Hydaelyn // Hydaelyn, the Mothercrystal (FIN) 329
 1 Balamb Garden, SeeD Academy // Balamb Garden, Airborne (FIN) 354
 1 Crystal Fragments // Summon: Alexander (FIN) 357
+1 Summon: Leviathan (FIN) 361
 1 Jecht, Reluctant Guardian // Braska's Final Aeon (FIN) 363
 1 Esper Origins // Summon: Esper Maduin (FIN) 370
 1 Dion, Bahamut's Dominant // Bahamut, Warden of Light (FIN) 376
@@ -119,7 +119,6 @@
 1 Traveling Chocobo (FIN) 551c
 1 Traveling Chocobo (FIN) 551f
 1 Cloud, Midgar Mercenary (FIN) 564
-1 Vivi Ornitier (FIN) 570
 1 Forest (FIN) 576
 1 Astrologian's Planisphere (FIN) 581
 1 Summon: Bahamut (PFIN) 1s
@@ -129,6 +128,8 @@
 1 Astrologian's Planisphere (PFIN) 46s
 1 Gogo, Master of Mimicry (PFIN) 54s
 1 Jill, Shiva's Dominant // Shiva, Warden of Ice (PFIN) 58s
+1 Summon: Leviathan (PFIN) 77s
+1 The Water Crystal (PFIN) 85s
 1 Y'shtola Rhul (PFIN) 86s
 1 Cecil, Dark Knight // Cecil, Redeemed Paladin (PFIN) 91s
 1 Jecht, Reluctant Guardian // Braska's Final Aeon (PFIN) 104s
@@ -141,7 +142,6 @@
 1 Esper Origins // Summon: Esper Maduin (PFIN) 185s
 1 Jumbo Cactuar (PFIN) 191s
 1 Balthier and Fran (PFIN) 213s
-1 Choco, Seeker of Paradise (PFIN) 215s
 1 Emet-Selch, Unsundered // Hades, Sorcerer of Eld (PFIN) 218s
 1 Joshua, Phoenix's Dominant // Phoenix, Warden of Fire (PFIN) 229s
 1 Kefka, Court Mage // Kefka, Ruler of Ruin (PFIN) 231s
