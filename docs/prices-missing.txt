@@ -1,16 +1,12 @@
-1 Adeline, Resplendent Cathar (FCA) 1
-1 Azusa, Lost but Seeking (FCA) 15
 1 Strixhaven Stadium (FCA) 63†
 1 Hildibrand Manderville // Gentleman's Rise (FIC) 83
 1 Hildibrand Manderville // Gentleman's Rise (FIC) 173
 1 Y'shtola, Night's Blessed (FIC) 207
 1 Celes, Rune Knight (FIC) 220
 1 Cloud, Ex-SOLDIER (FIC) 221
-1 Tifa, Martial Artist (FIC) 225
 1 Y'shtola, Night's Blessed (FIC) 226
 1 Hypnotic Sprite // Mesmeric Glare (FIC) 264
 1 Murderous Rider // Swift End (FIC) 279
-1 Solemn Simulacrum (FIC) 360
 1 Tataru Taru (FIC) 466
 1 Estinien Varlineau (FIC) 474
 1 Crystal Fragments // Summon: Alexander (FIN) 13
@@ -76,6 +72,7 @@
 1 Kuja, Genome Sorcerer // Trance Kuja, Fate Defied (FIN) 399
 1 Kuja, Genome Sorcerer // Trance Kuja, Fate Defied (FIN) 399†
 1 Dion, Bahamut's Dominant // Bahamut, Warden of Light (FIN) 428
+1 G'raha Tia (FIN) 429
 1 Venat, Heart of Hydaelyn // Hydaelyn, the Mothercrystal (FIN) 434
 1 Jill, Shiva's Dominant // Shiva, Warden of Ice (FIN) 438
 1 Cecil, Dark Knight // Cecil, Redeemed Paladin (FIN) 445
@@ -118,14 +115,13 @@
 1 Traveling Chocobo (FIN) 551b
 1 Traveling Chocobo (FIN) 551c
 1 Traveling Chocobo (FIN) 551f
-1 Cloud, Midgar Mercenary (FIN) 564
+1 Ultima Weapon (FIN) 563
 1 Forest (FIN) 576
 1 Astrologian's Planisphere (FIN) 581
 1 Summon: Bahamut (PFIN) 1s
 1 Dion, Bahamut's Dominant // Bahamut, Warden of Light (PFIN) 16s
 1 From Father to Son (PFIN) 20s
 1 Venat, Heart of Hydaelyn // Hydaelyn, the Mothercrystal (PFIN) 39s
-1 Astrologian's Planisphere (PFIN) 46s
 1 Gogo, Master of Mimicry (PFIN) 54s
 1 Jill, Shiva's Dominant // Shiva, Warden of Ice (PFIN) 58s
 1 Summon: Leviathan (PFIN) 77s
