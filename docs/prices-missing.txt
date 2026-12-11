@@ -5,12 +5,9 @@
 1 Celes, Rune Knight (FIC) 220
 1 Cloud, Ex-SOLDIER (FIC) 221
 1 Y'shtola, Night's Blessed (FIC) 226
-1 Chasm Skulker (FIC) 262
 1 Hypnotic Sprite // Mesmeric Glare (FIC) 264
 1 Murderous Rider // Swift End (FIC) 279
-1 Solemn Simulacrum (FIC) 360
-1 Tataru Taru (FIC) 466
-1 Estinien Varlineau (FIC) 474
+1 Barret, Avalanche Leader (FIC) 472
 1 Crystal Fragments // Summon: Alexander (FIN) 13
 1 Dion, Bahamut's Dominant // Bahamut, Warden of Light (FIN) 16
 1 Sidequest: Catch a Fish // Cooking Campsite (FIN) 31
@@ -28,7 +25,6 @@
 1 Sidequest: Play Blitzball // World Champion, Celestial Weapon (FIN) 158
 1 Esper Origins // Summon: Esper Maduin (FIN) 185
 1 Sidequest: Raise a Chocobo // Black Chocobo (FIN) 201
-1 Tifa Lockhart (FIN) 206
 1 Tifa's Limit Break (FIN) 207
 1 Emet-Selch, Unsundered // Hades, Sorcerer of Eld (FIN) 218
 1 The Emperor of Palamecia // The Lord Master of Hell (FIN) 219
@@ -59,7 +55,6 @@
 1 Venat, Heart of Hydaelyn // Hydaelyn, the Mothercrystal (FIN) 329
 1 Balamb Garden, SeeD Academy // Balamb Garden, Airborne (FIN) 354
 1 Crystal Fragments // Summon: Alexander (FIN) 357
-1 Summon: Leviathan (FIN) 361
 1 Jecht, Reluctant Guardian // Braska's Final Aeon (FIN) 363
 1 Esper Origins // Summon: Esper Maduin (FIN) 370
 1 Dion, Bahamut's Dominant // Bahamut, Warden of Light (FIN) 376
@@ -117,13 +112,11 @@
 1 Traveling Chocobo (FIN) 551b
 1 Traveling Chocobo (FIN) 551c
 1 Traveling Chocobo (FIN) 551f
-1 Rosa, Resolute White Mage (FIN) 555
-1 Ultima Weapon (FIN) 563
+1 Vivi Ornitier (FIN) 570
 1 Forest (FIN) 576
 1 Astrologian's Planisphere (FIN) 581
 1 Summon: Bahamut (PFIN) 1s
 1 Dion, Bahamut's Dominant // Bahamut, Warden of Light (PFIN) 16s
-1 From Father to Son (PFIN) 20s
 1 Venat, Heart of Hydaelyn // Hydaelyn, the Mothercrystal (PFIN) 39s
 1 Gogo, Master of Mimicry (PFIN) 54s
 1 Jill, Shiva's Dominant // Shiva, Warden of Ice (PFIN) 58s
@@ -133,12 +126,10 @@
 1 Jecht, Reluctant Guardian // Braska's Final Aeon (PFIN) 104s
 1 Ninja's Blades (PFIN) 108s
 1 Sephiroth, Fabled SOLDIER // Sephiroth, One-Winged Angel (PFIN) 115s
-1 Summon: Primal Odin (PFIN) 121s
 1 Vincent Valentine // Galian Beast (PFIN) 125s
 1 Zenos yae Galvus // Shinryu, Transcendent Rival (PFIN) 127s
 1 Clive, Ifrit's Dominant // Ifrit, Warden of Inferno (PFIN) 133s
 1 Esper Origins // Summon: Esper Maduin (PFIN) 185s
-1 Jumbo Cactuar (PFIN) 191s
 1 Balthier and Fran (PFIN) 213s
 1 Emet-Selch, Unsundered // Hades, Sorcerer of Eld (PFIN) 218s
 1 Joshua, Phoenix's Dominant // Phoenix, Warden of Fire (PFIN) 229s
