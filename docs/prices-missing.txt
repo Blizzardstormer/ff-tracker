@@ -7,7 +7,7 @@
 1 Hypnotic Sprite // Mesmeric Glare (FIC) 264
 1 Murderous Rider // Swift End (FIC) 279
 1 Solemn Simulacrum (FIC) 360
-1 Barret, Avalanche Leader (FIC) 472
+1 Aerith, Last Ancient (FIC) 471
 1 Crystal Fragments // Summon: Alexander (FIN) 13
 1 Dion, Bahamut's Dominant // Bahamut, Warden of Light (FIN) 16
 1 Sidequest: Catch a Fish // Cooking Campsite (FIN) 31
@@ -110,6 +110,7 @@
 1 Traveling Chocobo (FIN) 551a
 1 Traveling Chocobo (FIN) 551b
 1 Traveling Chocobo (FIN) 551f
+1 Choco, Seeker of Paradise (FIN) 569
 1 Forest (FIN) 576
 1 Astrologian's Planisphere (FIN) 581
 1 Summon: Bahamut (PFIN) 1s
@@ -139,7 +140,7 @@
 1 Terra, Magical Adept // Esper Terra (PFIN) 245s
 1 Vivi Ornitier (PFIN) 248s
 1 Aettir and Priwen (PFIN) 253s
-1 The Masamune (PFIN) 264s
+1 Excalibur II (PFIN) 257s
 1 The Regalia (PFIN) 267s
 1 Balamb Garden, SeeD Academy // Balamb Garden, Airborne (PFIN) 272s
 1 Ishgard, the Holy See // Faith & Grief (PFIN) 283s
