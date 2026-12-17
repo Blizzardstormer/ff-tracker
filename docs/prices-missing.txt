@@ -1,4 +1,3 @@
-1 Primeval Titan (FCA) 48
 1 Strixhaven Stadium (FCA) 63†
 1 Hildibrand Manderville // Gentleman's Rise (FIC) 83
 1 Hildibrand Manderville // Gentleman's Rise (FIC) 173
@@ -7,7 +6,7 @@
 1 Hypnotic Sprite // Mesmeric Glare (FIC) 264
 1 Murderous Rider // Swift End (FIC) 279
 1 Night's Whisper (FIC) 280
-1 Aerith, Last Ancient (FIC) 471
+1 Solemn Simulacrum (FIC) 360
 1 Crystal Fragments // Summon: Alexander (FIN) 13
 1 Dion, Bahamut's Dominant // Bahamut, Warden of Light (FIN) 16
 1 Sidequest: Catch a Fish // Cooking Campsite (FIN) 31
@@ -111,7 +110,7 @@
 1 Traveling Chocobo (FIN) 551a
 1 Traveling Chocobo (FIN) 551b
 1 Traveling Chocobo (FIN) 551f
-1 Island (FIN) 573
+1 Plains (FIN) 572
 1 Swamp (FIN) 574
 1 Mountain (FIN) 575
 1 Forest (FIN) 576
