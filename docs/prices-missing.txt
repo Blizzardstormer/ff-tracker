@@ -1,15 +1,12 @@
-1 Primeval Titan (FCA) 48
 1 Strixhaven Stadium (FCA) 63†
 1 Hildibrand Manderville // Gentleman's Rise (FIC) 83
 1 Hildibrand Manderville // Gentleman's Rise (FIC) 173
 1 Y'shtola, Night's Blessed (FIC) 207
 1 Cloud, Ex-SOLDIER (FIC) 221
 1 Y'shtola, Night's Blessed (FIC) 226
-1 Chasm Skulker (FIC) 262
 1 Hypnotic Sprite // Mesmeric Glare (FIC) 264
 1 Murderous Rider // Swift End (FIC) 279
 1 Night's Whisper (FIC) 280
-1 Arcane Signet (FIC) 332
 1 Mind Stone (FIC) 353
 1 Crystal Fragments // Summon: Alexander (FIN) 13
 1 Dion, Bahamut's Dominant // Bahamut, Warden of Light (FIN) 16
@@ -55,8 +52,10 @@
 1 Kefka, Court Mage // Kefka, Ruler of Ruin (FIN) 322
 1 Terra, Magical Adept // Esper Terra (FIN) 323
 1 Venat, Heart of Hydaelyn // Hydaelyn, the Mothercrystal (FIN) 329
+1 Sin, Spira's Punishment (FIN) 348
 1 Balamb Garden, SeeD Academy // Balamb Garden, Airborne (FIN) 354
 1 Crystal Fragments // Summon: Alexander (FIN) 357
+1 Summon: Leviathan (FIN) 361
 1 Jecht, Reluctant Guardian // Braska's Final Aeon (FIN) 363
 1 Esper Origins // Summon: Esper Maduin (FIN) 370
 1 Dion, Bahamut's Dominant // Bahamut, Warden of Light (FIN) 376
@@ -145,9 +144,11 @@
 1 Vivi Ornitier (PFIN) 248s
 1 Aettir and Priwen (PFIN) 253s
 1 Excalibur II (PFIN) 257s
+1 The Regalia (PFIN) 267s
 1 Balamb Garden, SeeD Academy // Balamb Garden, Airborne (PFIN) 272s
 1 Ishgard, the Holy See // Faith & Grief (PFIN) 283s
 1 Jidoor, Aristocratic Capital // Overture (PFIN) 284s
 1 Lindblum, Industrial Regency // Mage Siege (PFIN) 285s
 1 Midgar, City of Mako // Reactor Raid (PFIN) 286s
+1 Starting Town (PFIN) 289s
 1 Zanarkand, Ancient Metropolis // Lasting Fayth (PFIN) 293s
