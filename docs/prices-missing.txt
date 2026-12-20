@@ -1,13 +1,18 @@
 1 Strixhaven Stadium (FCA) 63†
 1 Hildibrand Manderville // Gentleman's Rise (FIC) 83
+1 Sin, Unending Cataclysm (FIC) 95
 1 Hildibrand Manderville // Gentleman's Rise (FIC) 173
 1 Y'shtola, Night's Blessed (FIC) 207
+1 G'raha Tia, Scion Reborn (FIC) 211
+1 Yuna, Grand Summoner (FIC) 216
 1 Cloud, Ex-SOLDIER (FIC) 221
 1 Y'shtola, Night's Blessed (FIC) 226
 1 Hypnotic Sprite // Mesmeric Glare (FIC) 264
 1 Murderous Rider // Swift End (FIC) 279
 1 Night's Whisper (FIC) 280
+1 Arcane Signet (FIC) 332
 1 Mind Stone (FIC) 353
+1 Solemn Simulacrum (FIC) 360
 1 Crystal Fragments // Summon: Alexander (FIN) 13
 1 Dion, Bahamut's Dominant // Bahamut, Warden of Light (FIN) 16
 1 Sidequest: Catch a Fish // Cooking Campsite (FIN) 31
@@ -82,7 +87,6 @@
 1 Vincent Valentine // Galian Beast (FIN) 454
 1 Zenos yae Galvus // Shinryu, Transcendent Rival (FIN) 455
 1 Clive, Ifrit's Dominant // Ifrit, Warden of Inferno (FIN) 458
-1 Cloud, Planet's Champion (FIN) 482
 1 Emet-Selch, Unsundered // Hades, Sorcerer of Eld (FIN) 483
 1 The Emperor of Palamecia // The Lord Master of Hell (FIN) 484
 1 Exdeath, Void Warlock // Neo Exdeath, Dimension's End (FIN) 485
@@ -108,11 +112,13 @@
 1 Kefka, Court Mage // Kefka, Ruler of Ruin (FIN) 543
 1 Kuja, Genome Sorcerer // Trance Kuja, Fate Defied (FIN) 544
 1 Kuja, Genome Sorcerer // Trance Kuja, Fate Defied (FIN) 544†
+1 Yuna, Hope of Spira (FIN) 549
 1 Traveling Chocobo (FIN) 551
 1 Traveling Chocobo (FIN) 551a
 1 Traveling Chocobo (FIN) 551b
 1 Traveling Chocobo (FIN) 551c
 1 Traveling Chocobo (FIN) 551f
+1 Ultimecia, Temporal Threat (FIN) 556
 1 Choco, Seeker of Paradise (FIN) 569
 1 Mountain (FIN) 575
 1 Forest (FIN) 576
@@ -150,5 +156,4 @@
 1 Jidoor, Aristocratic Capital // Overture (PFIN) 284s
 1 Lindblum, Industrial Regency // Mage Siege (PFIN) 285s
 1 Midgar, City of Mako // Reactor Raid (PFIN) 286s
-1 Starting Town (PFIN) 289s
 1 Zanarkand, Ancient Metropolis // Lasting Fayth (PFIN) 293s
