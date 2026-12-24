@@ -1,7 +1,9 @@
 1 Farseek (FCA) 45
 1 Primeval Titan (FCA) 48
 1 Strixhaven Stadium (FCA) 63†
+1 Lulu, Stern Guardian (FIC) 38
 1 Hildibrand Manderville // Gentleman's Rise (FIC) 83
+1 Yuna's Whistle (FIC) 126
 1 Hildibrand Manderville // Gentleman's Rise (FIC) 173
 1 G'raha Tia, Scion Reborn (FIC) 211
 1 Yuna, Grand Summoner (FIC) 216
@@ -15,6 +17,7 @@
 1 Venat, Heart of Hydaelyn // Hydaelyn, the Mothercrystal (FIN) 39
 1 Jill, Shiva's Dominant // Shiva, Warden of Ice (FIN) 58
 1 Sidequest: Card Collection // Magicked Card (FIN) 73
+1 Summon: Leviathan (FIN) 77
 1 Cecil, Dark Knight // Cecil, Redeemed Paladin (FIN) 91
 1 Ragnarok, Divine Deliverance (FIN) 99b
 1 Jecht, Reluctant Guardian // Braska's Final Aeon (FIN) 104
@@ -67,6 +70,7 @@
 1 Vincent Valentine // Galian Beast (FIN) 383
 1 Zenos yae Galvus // Shinryu, Transcendent Rival (FIN) 384
 1 Clive, Ifrit's Dominant // Ifrit, Warden of Inferno (FIN) 385
+1 Tifa Lockhart (FIN) 391
 1 Emet-Selch, Unsundered // Hades, Sorcerer of Eld (FIN) 394
 1 Joshua, Phoenix's Dominant // Phoenix, Warden of Fire (FIN) 397
 1 Kefka, Court Mage // Kefka, Ruler of Ruin (FIN) 398
@@ -116,8 +120,6 @@
 1 Traveling Chocobo (FIN) 551c
 1 Traveling Chocobo (FIN) 551d
 1 Traveling Chocobo (FIN) 551f
-1 Choco, Seeker of Paradise (FIN) 569
-1 Vivi Ornitier (FIN) 570
 1 Astrologian's Planisphere (FIN) 581
 1 Circle of Power (FIN) 583
 1 Summon: Bahamut (PFIN) 1s
@@ -136,7 +138,6 @@
 1 Vincent Valentine // Galian Beast (PFIN) 125s
 1 Zenos yae Galvus // Shinryu, Transcendent Rival (PFIN) 127s
 1 Clive, Ifrit's Dominant // Ifrit, Warden of Inferno (PFIN) 133s
-1 The Fire Crystal (PFIN) 135s
 1 Seifer Almasy (PFIN) 156s
 1 Summon: Brynhildr (PFIN) 160s
 1 Summon: G.F. Cerberus (PFIN) 162s
