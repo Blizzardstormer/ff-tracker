@@ -1,4 +1,4 @@
-1 Farseek (FCA) 45
+1 Primeval Titan (FCA) 48
 1 Strixhaven Stadium (FCA) 63†
 1 Hildibrand Manderville // Gentleman's Rise (FIC) 83
 1 Yuna's Whistle (FIC) 126
@@ -6,11 +6,11 @@
 1 G'raha Tia, Scion Reborn (FIC) 211
 1 Yuna, Grand Summoner (FIC) 216
 1 Cloud, Ex-SOLDIER (FIC) 221
+1 Y'shtola, Night's Blessed (FIC) 226
+1 Yuna, Grand Summoner (FIC) 227
 1 Chasm Skulker (FIC) 262
 1 Hypnotic Sprite // Mesmeric Glare (FIC) 264
 1 Murderous Rider // Swift End (FIC) 279
-1 Mind Stone (FIC) 353
-1 Sol Ring (FIC) 358
 1 Crystal Fragments // Summon: Alexander (FIN) 13
 1 Dion, Bahamut's Dominant // Bahamut, Warden of Light (FIN) 16
 1 Sidequest: Catch a Fish // Cooking Campsite (FIN) 31
@@ -55,7 +55,6 @@
 1 Kefka, Court Mage // Kefka, Ruler of Ruin (FIN) 322
 1 Terra, Magical Adept // Esper Terra (FIN) 323
 1 Venat, Heart of Hydaelyn // Hydaelyn, the Mothercrystal (FIN) 329
-1 Sin, Spira's Punishment (FIN) 348
 1 Balamb Garden, SeeD Academy // Balamb Garden, Airborne (FIN) 354
 1 Crystal Fragments // Summon: Alexander (FIN) 357
 1 Summon: Leviathan (FIN) 361
@@ -118,14 +117,11 @@
 1 Traveling Chocobo (FIN) 551c
 1 Traveling Chocobo (FIN) 551d
 1 Traveling Chocobo (FIN) 551f
-1 Astrologian's Planisphere (FIN) 581
-1 Circle of Power (FIN) 583
 1 Summon: Bahamut (PFIN) 1s
 1 Dion, Bahamut's Dominant // Bahamut, Warden of Light (PFIN) 16s
 1 Venat, Heart of Hydaelyn // Hydaelyn, the Mothercrystal (PFIN) 39s
 1 Jill, Shiva's Dominant // Shiva, Warden of Ice (PFIN) 58s
 1 Summon: Leviathan (PFIN) 77s
-1 The Water Crystal (PFIN) 85s
 1 Y'shtola Rhul (PFIN) 86s
 1 Cecil, Dark Knight // Cecil, Redeemed Paladin (PFIN) 91s
 1 The Darkness Crystal (PFIN) 96s
