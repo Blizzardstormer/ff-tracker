@@ -11,6 +11,8 @@
 1 Chasm Skulker (FIC) 262
 1 Hypnotic Sprite // Mesmeric Glare (FIC) 264
 1 Murderous Rider // Swift End (FIC) 279
+1 Tataru Taru (FIC) 466
+1 Plains (FIC) 478
 1 Crystal Fragments // Summon: Alexander (FIN) 13
 1 Dion, Bahamut's Dominant // Bahamut, Warden of Light (FIN) 16
 1 Sidequest: Catch a Fish // Cooking Campsite (FIN) 31
@@ -57,7 +59,6 @@
 1 Venat, Heart of Hydaelyn // Hydaelyn, the Mothercrystal (FIN) 329
 1 Balamb Garden, SeeD Academy // Balamb Garden, Airborne (FIN) 354
 1 Crystal Fragments // Summon: Alexander (FIN) 357
-1 Summon: Leviathan (FIN) 361
 1 Jecht, Reluctant Guardian // Braska's Final Aeon (FIN) 363
 1 Esper Origins // Summon: Esper Maduin (FIN) 370
 1 Dion, Bahamut's Dominant // Bahamut, Warden of Light (FIN) 376
