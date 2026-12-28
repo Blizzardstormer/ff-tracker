@@ -1,5 +1,6 @@
 1 Primeval Titan (FCA) 48
 1 Strixhaven Stadium (FCA) 63†
+1 Lulu, Stern Guardian (FIC) 38
 1 Hildibrand Manderville // Gentleman's Rise (FIC) 83
 1 Yuna's Whistle (FIC) 126
 1 Hildibrand Manderville // Gentleman's Rise (FIC) 173
@@ -7,11 +8,10 @@
 1 Yuna, Grand Summoner (FIC) 216
 1 Cloud, Ex-SOLDIER (FIC) 221
 1 Y'shtola, Night's Blessed (FIC) 226
-1 Yuna, Grand Summoner (FIC) 227
 1 Chasm Skulker (FIC) 262
 1 Hypnotic Sprite // Mesmeric Glare (FIC) 264
 1 Murderous Rider // Swift End (FIC) 279
-1 Tataru Taru (FIC) 466
+1 Forge of Heroes (FIC) 395
 1 Plains (FIC) 478
 1 Crystal Fragments // Summon: Alexander (FIN) 13
 1 Dion, Bahamut's Dominant // Bahamut, Warden of Light (FIN) 16
@@ -59,6 +59,7 @@
 1 Venat, Heart of Hydaelyn // Hydaelyn, the Mothercrystal (FIN) 329
 1 Balamb Garden, SeeD Academy // Balamb Garden, Airborne (FIN) 354
 1 Crystal Fragments // Summon: Alexander (FIN) 357
+1 Summon: Leviathan (FIN) 361
 1 Jecht, Reluctant Guardian // Braska's Final Aeon (FIN) 363
 1 Esper Origins // Summon: Esper Maduin (FIN) 370
 1 Dion, Bahamut's Dominant // Bahamut, Warden of Light (FIN) 376
@@ -133,13 +134,9 @@
 1 Clive, Ifrit's Dominant // Ifrit, Warden of Inferno (PFIN) 133s
 1 The Fire Crystal (PFIN) 135s
 1 Seifer Almasy (PFIN) 156s
-1 Summon: Brynhildr (PFIN) 160s
-1 Summon: G.F. Cerberus (PFIN) 162s
-1 Triple Triad (PFIN) 166s
 1 Esper Origins // Summon: Esper Maduin (PFIN) 185s
 1 Balthier and Fran (PFIN) 213s
 1 Emet-Selch, Unsundered // Hades, Sorcerer of Eld (PFIN) 218s
-1 Hope Estheim (PFIN) 226s
 1 Joshua, Phoenix's Dominant // Phoenix, Warden of Fire (PFIN) 229s
 1 Kefka, Court Mage // Kefka, Ruler of Ruin (PFIN) 231s
 1 Kuja, Genome Sorcerer // Trance Kuja, Fate Defied (PFIN) 232s
@@ -150,7 +147,6 @@
 1 Vivi Ornitier (PFIN) 248s
 1 Aettir and Priwen (PFIN) 253s
 1 Excalibur II (PFIN) 257s
-1 The Regalia (PFIN) 267s
 1 Balamb Garden, SeeD Academy // Balamb Garden, Airborne (PFIN) 272s
 1 Ishgard, the Holy See // Faith & Grief (PFIN) 283s
 1 Jidoor, Aristocratic Capital // Overture (PFIN) 284s
