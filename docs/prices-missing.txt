@@ -1,6 +1,5 @@
 1 Primeval Titan (FCA) 48
 1 Strixhaven Stadium (FCA) 63†
-1 Lulu, Stern Guardian (FIC) 38
 1 Hildibrand Manderville // Gentleman's Rise (FIC) 83
 1 Yuna's Whistle (FIC) 126
 1 Hildibrand Manderville // Gentleman's Rise (FIC) 173
@@ -8,11 +7,10 @@
 1 Yuna, Grand Summoner (FIC) 216
 1 Cloud, Ex-SOLDIER (FIC) 221
 1 Y'shtola, Night's Blessed (FIC) 226
-1 Chasm Skulker (FIC) 262
 1 Hypnotic Sprite // Mesmeric Glare (FIC) 264
 1 Murderous Rider // Swift End (FIC) 279
+1 Sol Ring (FIC) 358
 1 Forge of Heroes (FIC) 395
-1 Plains (FIC) 478
 1 Crystal Fragments // Summon: Alexander (FIN) 13
 1 Dion, Bahamut's Dominant // Bahamut, Warden of Light (FIN) 16
 1 Sidequest: Catch a Fish // Cooking Campsite (FIN) 31
@@ -27,6 +25,7 @@
 1 Vincent Valentine // Galian Beast (FIN) 125
 1 Zenos yae Galvus // Shinryu, Transcendent Rival (FIN) 127
 1 Clive, Ifrit's Dominant // Ifrit, Warden of Inferno (FIN) 133
+1 Firion, Wild Rose Warrior (FIN) 137
 1 Sidequest: Play Blitzball // World Champion, Celestial Weapon (FIN) 158
 1 Esper Origins // Summon: Esper Maduin (FIN) 185
 1 Sidequest: Raise a Chocobo // Black Chocobo (FIN) 201
@@ -70,6 +69,7 @@
 1 Vincent Valentine // Galian Beast (FIN) 383
 1 Zenos yae Galvus // Shinryu, Transcendent Rival (FIN) 384
 1 Clive, Ifrit's Dominant // Ifrit, Warden of Inferno (FIN) 385
+1 Tifa Lockhart (FIN) 391
 1 Emet-Selch, Unsundered // Hades, Sorcerer of Eld (FIN) 394
 1 Joshua, Phoenix's Dominant // Phoenix, Warden of Fire (FIN) 397
 1 Kefka, Court Mage // Kefka, Ruler of Ruin (FIN) 398
