@@ -8,8 +8,6 @@
 1 Y'shtola, Night's Blessed (FIC) 226
 1 Hypnotic Sprite // Mesmeric Glare (FIC) 264
 1 Murderous Rider // Swift End (FIC) 279
-1 Sol Ring (FIC) 358
-1 Forge of Heroes (FIC) 395
 1 Mog, Moogle Warrior (FIC) 476
 1 Crystal Fragments // Summon: Alexander (FIN) 13
 1 Dion, Bahamut's Dominant // Bahamut, Warden of Light (FIN) 16
@@ -68,7 +66,6 @@
 1 Vincent Valentine // Galian Beast (FIN) 383
 1 Zenos yae Galvus // Shinryu, Transcendent Rival (FIN) 384
 1 Clive, Ifrit's Dominant // Ifrit, Warden of Inferno (FIN) 385
-1 Tifa Lockhart (FIN) 391
 1 Emet-Selch, Unsundered // Hades, Sorcerer of Eld (FIN) 394
 1 Joshua, Phoenix's Dominant // Phoenix, Warden of Fire (FIN) 397
 1 Kefka, Court Mage // Kefka, Ruler of Ruin (FIN) 398
@@ -93,6 +90,7 @@
 1 Kefka, Court Mage // Kefka, Ruler of Ruin (FIN) 496
 1 Kuja, Genome Sorcerer // Trance Kuja, Fate Defied (FIN) 497
 1 Kuja, Genome Sorcerer // Trance Kuja, Fate Defied (FIN) 497†
+1 Sephiroth, Planet's Heir (FIN) 505
 1 Serah Farron // Crystallized Serah (FIN) 506
 1 Terra, Magical Adept // Esper Terra (FIN) 511
 1 Ultimecia, Time Sorceress // Ultimecia, Omnipotent (FIN) 513
@@ -117,9 +115,12 @@
 1 Traveling Chocobo (FIN) 551c
 1 Traveling Chocobo (FIN) 551d
 1 Traveling Chocobo (FIN) 551f
+1 Seymour Flux (FIN) 558
 1 Summon: Bahamut (PFIN) 1s
 1 Dion, Bahamut's Dominant // Bahamut, Warden of Light (PFIN) 16s
+1 From Father to Son (PFIN) 20s
 1 Venat, Heart of Hydaelyn // Hydaelyn, the Mothercrystal (PFIN) 39s
+1 The Wind Crystal (PFIN) 43s
 1 Jill, Shiva's Dominant // Shiva, Warden of Ice (PFIN) 58s
 1 Summon: Leviathan (PFIN) 77s
 1 Y'shtola Rhul (PFIN) 86s
@@ -141,8 +142,8 @@
 1 Lightning, Army of One (PFIN) 233s
 1 Serah Farron // Crystallized Serah (PFIN) 240s
 1 Sin, Spira's Punishment (PFIN) 242s
+1 Tellah, Great Sage (PFIN) 244s
 1 Terra, Magical Adept // Esper Terra (PFIN) 245s
-1 Vivi Ornitier (PFIN) 248s
 1 Aettir and Priwen (PFIN) 253s
 1 Excalibur II (PFIN) 257s
 1 The Regalia (PFIN) 267s
