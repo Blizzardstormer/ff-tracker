@@ -1,10 +1,8 @@
-1 Primeval Titan (FCA) 48
 1 Strixhaven Stadium (FCA) 63†
-1 Cloud's Limit Break (FIC) 14
 1 Hildibrand Manderville // Gentleman's Rise (FIC) 83
 1 Yuna's Whistle (FIC) 126
 1 Hildibrand Manderville // Gentleman's Rise (FIC) 173
-1 G'raha Tia, Scion Reborn (FIC) 211
+1 Y'shtola, Night's Blessed (FIC) 207
 1 Cloud, Ex-SOLDIER (FIC) 221
 1 Hypnotic Sprite // Mesmeric Glare (FIC) 264
 1 Murderous Rider // Swift End (FIC) 279
@@ -24,7 +22,6 @@
 1 Vincent Valentine // Galian Beast (FIN) 125
 1 Zenos yae Galvus // Shinryu, Transcendent Rival (FIN) 127
 1 Clive, Ifrit's Dominant // Ifrit, Warden of Inferno (FIN) 133
-1 Firion, Wild Rose Warrior (FIN) 137
 1 Sidequest: Play Blitzball // World Champion, Celestial Weapon (FIN) 158
 1 Esper Origins // Summon: Esper Maduin (FIN) 185
 1 Sidequest: Raise a Chocobo // Black Chocobo (FIN) 201
@@ -104,7 +101,6 @@
 1 Vincent Valentine // Galian Beast (FIN) 528
 1 Zenos yae Galvus // Shinryu, Transcendent Rival (FIN) 529
 1 Clive, Ifrit's Dominant // Ifrit, Warden of Inferno (FIN) 530
-1 Firion, Wild Rose Warrior (FIN) 531
 1 Emet-Selch, Unsundered // Hades, Sorcerer of Eld (FIN) 539
 1 Joshua, Phoenix's Dominant // Phoenix, Warden of Fire (FIN) 542
 1 Kefka, Court Mage // Kefka, Ruler of Ruin (FIN) 543
@@ -118,13 +114,11 @@
 1 Traveling Chocobo (FIN) 551f
 1 Seymour Flux (FIN) 558
 1 Swamp (FIN) 574
-1 Summon: Bahamut (PFIN) 1s
+1 Circle of Power (FIN) 583
 1 Dion, Bahamut's Dominant // Bahamut, Warden of Light (PFIN) 16s
-1 From Father to Son (PFIN) 20s
 1 Venat, Heart of Hydaelyn // Hydaelyn, the Mothercrystal (PFIN) 39s
 1 The Wind Crystal (PFIN) 43s
 1 Jill, Shiva's Dominant // Shiva, Warden of Ice (PFIN) 58s
-1 Summon: Leviathan (PFIN) 77s
 1 Y'shtola Rhul (PFIN) 86s
 1 Cecil, Dark Knight // Cecil, Redeemed Paladin (PFIN) 91s
 1 Jecht, Reluctant Guardian // Braska's Final Aeon (PFIN) 104s
